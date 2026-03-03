@@ -1,0 +1,46 @@
+# Ignore standard Spring Boot HELP file
+HELP.md
+
+# Ignore Maven compilation output (class files, jars, etc.)
+target/
+
+# Ignore the Maven wrapper itself except for the required jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Explicitly ignore target folders potentially nested in source directories (rare but good practice)
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS (Spring Tool Suite) IDE Files ###
+# Ignore files generated and used by Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA IDE Files ###
+# Ignore IntelliJ project configuration overrides and local workspace settings
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans IDE Files ###
+# Ignore NetBeans build and configuration directories
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Ignore Gradle build output (in case Gradle is used later)
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code IDE Files ###
+# Ignore VSCode local workspace configuration
+.vscode/
